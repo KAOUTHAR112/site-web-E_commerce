@@ -1,0 +1,21 @@
+# Local configuration and secrets
+/config.php
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime files
+*.log
+*.tmp
+*.cache
+
+# Optional local uploads
+/uploads/*
+!/uploads/.gitkeep
